@@ -1,0 +1,6 @@
+[
+  {"file": "linkedin.svg", "name": "LinkedIn", "source": "gilbarbara/logos", "licence": "CC0-1.0", "url": "https://github.com/gilbarbara/logos", "trademark": true},
+  {"file": "leetcode.svg", "name": "LeetCode", "source": "simple-icons", "licence": "CC0-1.0", "url": "https://github.com/simple-icons/simple-icons", "trademark": true},
+  {"file": "github.svg", "name": "GitHub", "source": "simple-icons", "licence": "CC0-1.0", "url": "https://github.com/simple-icons/simple-icons", "trademark": true},
+  {"file": "ui-file-text.svg", "name": "File text", "source": "lucide", "licence": "ISC", "url": "https://github.com/lucide-icons/lucide"}
+]
