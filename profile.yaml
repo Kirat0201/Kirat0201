@@ -1,0 +1,52 @@
+version: 1
+github:
+  username: Kirat0201
+identity:
+  name: Kirat
+  headline: SECURITY · MARKETS · AGENT TOOLING
+  tagline: I build small, sharp tools for security, market research and AI agents.
+theme:
+  preset: terminal
+  primary: "#7EE787"
+  secondary: "#8B949E"
+links:
+  - label: GitHub
+    url: https://github.com/Kirat0201
+layers:
+  - name: DETECT
+    project: SSHSentry
+    description: Spot SSH brute-force attacks in Linux auth logs
+    tone: primary
+  - name: RESEARCH
+    project: induss-research-mcp
+    description: MCP server for Indian company research
+    tone: primary
+  - name: LEARN
+    project: MathDotConnect
+    description: Explore the equations that connect our world
+    tone: secondary
+  - name: SHOWCASE
+    project: harkirat-portfolio
+    description: Personal portfolio with an interactive koi pond
+    tone: secondary
+flagships:
+  - repo: SSHSentry
+    role: SECURITY
+    description: Zero-dependency Python tool that detects SSH brute-force attacks from Linux auth logs.
+    tone: primary
+  - repo: induss-research-mcp
+    role: MARKETS
+    description: MCP server that pulls financials and ownership for listed Indian companies into research reports.
+    tone: primary
+  - repo: MathDotConnect
+    role: LEARNING
+    description: Curated equations with the stories behind them, search, and a personal notebook.
+    tone: secondary
+module_groups:
+  - name: Web
+    projects:
+      - repo: harkirat-portfolio
+        description: Personal portfolio with selected projects and an interactive koi pond.
+settings:
+  show_stars: false
+  show_badges: false
