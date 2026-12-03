@@ -80,4 +80,4 @@ I'm a **computer science undergrad at Thapar Institute of Engineering and Techno
 
 ---
 
-<p align="center"><sub>Say hello on <a href="https://www.linkedin.com/in/harkiratsingh01/">LinkedIn</a>.<br>Layout adapted from <a href="https://github.com/SajjadPSavoji/SajjadPSavoji">SajjadPSavoji's profile</a> (MIT). Icons: Lucide (ISC), Simple Icons (CC0) and SVG Logos (CC0); brand marks belong to their owners.</sub></p>
+<p align="center"><sub>Say hello on <a href="https://www.linkedin.com/in/harkiratsingh01/">LinkedIn</a>.
